@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Bruno Nascimento",
+    "label": "Full-Stack Developer | Integrations and Customer Solutions",
+    "email": "chipskein.dev@gmail.com",
+    "summary": "Full-stack developer with 5 years of experience adapting and integrating software into customers' operations in agribusiness, manufacturing and logistics. I deliver end to end: API, interface, ERP integration and production troubleshooting. I built the back end of a product from scratch through to production, led teams of 3 to 5 people, and developed an applied AI project with a local LLM, OCR and computer vision.",
+    "location": { "city": "Rio Grande", "region": "RS", "countryCode": "BR" },
+    "profiles": [
+      { "network": "LinkedIn", "username": "brunoafdon", "url": "https://www.linkedin.com/in/brunoafdon" },
+      { "network": "GitHub", "username": "Chipskein", "url": "https://github.com/Chipskein" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Oficina5",
+      "position": "Full-Stack Developer",
+      "location": "Uberaba, Brazil (remote)",
+      "startDate": "2025-03",
+      "description": "ConnectERP product team and software studio",
+      "highlights": [
+        "Adapt and extend ConnectERP for more than 10 customers, implementing business rules, screens and integrations specific to each operation.",
+        "Work across back end and front end, from development through acceptance testing to production, including hotfixes in financial and authentication modules.",
+        "Fixed an order import that crashed the environment above 50,000 records by moving processing to async queues (Bull/Redis) and resolving a memory leak, which ended the production outages.",
+        "Implemented and extended integrations with Protheus ERP, TecnoSpeed and DocuSign: tax documents, e-signature and order sync.",
+        "Integrated purchasing (requisitions, orders and loan-for-use contracts) with Protheus over REST, covering sync, creation and approval (in customer acceptance testing).",
+        "Implemented director-level order approval, with price and payment-term variation rules and value-based approval limits.",
+        "Built screens, reports and forms in Angular/TypeScript, such as usage auditing by branch and stock balances with Excel export.",
+        "Built a Python/FastAPI service for assessing irrigation pivots, replacing manual spreadsheets.",
+        "Sat in on customer meetings and implemented the requested adjustments in the product."
+      ]
+    },
+    {
+      "name": "Gestão Boa",
+      "position": "Back-end Developer",
+      "location": "Rio Grande, Brazil",
+      "startDate": "2023-12",
+      "endDate": "2025-12",
+      "description": "Consulting, alongside main role",
+      "highlights": [
+        "Built the web and mobile back end of a financial management platform for small businesses in Go and PostgreSQL (services, sellers, commissions and cash control), from scratch to production.",
+        "Implemented booking through WhatsApp (WAHA) and public links, adding channels without requiring a dedicated app.",
+        "Deployed the services with Docker on VPS and GCP, owning the full back-end cycle."
+      ]
+    },
+    {
+      "name": "SIAPESQ",
+      "position": "Full-Stack Developer and Team Lead",
+      "location": "Rio Grande, Brazil",
+      "startDate": "2023-07",
+      "endDate": "2025-09",
+      "description": "Consulting, alongside main role",
+      "highlights": [
+        "Led 3 to 5 developers on two platforms for the fishing and environmental sectors, coordinating technical and architectural decisions. Both were delivered to production.",
+        "Built the back end of SIAPREPS (Python, Node.js and PostgreSQL), an onboard platform that generates species heatmaps and integrates with vessel GPS.",
+        "Built CI/CD pipelines to download environmental variables (Sentinel/GDAL) and generate species distribution models in R, deployed to AWS and VPS."
+      ]
+    },
+    {
+      "name": "AIRed",
+      "position": "Back-end Developer",
+      "location": "Uberaba, Brazil",
+      "startDate": "2022-03",
+      "endDate": "2025-01",
+      "description": "ManejoRemoto, a farm management platform",
+      "highlights": [
+        "Owned the Python, Node.js and MariaDB back end of a platform serving about 1,500 farms in production.",
+        "Built a sync service in Go and an offline-first React Native/Expo app for field use without coverage.",
+        "Built satellite image processing (Sentinel, GDAL and Azure Functions) that automated pasture quality reports.",
+        "Integrated Pagarme payments: charges, recurring plans and webhooks.",
+        "Wrote automated tests and maintained the services with Docker on Azure."
+      ]
+    },
+    {
+      "name": "IFRS",
+      "position": "Full-Stack Developer (internship)",
+      "location": "Rio Grande, Brazil",
+      "startDate": "2021-06",
+      "endDate": "2022-03",
+      "highlights": [
+        "Built QLocal end to end (Node.js, PostgreSQL, Redis and React Native), an app for rating places on accessibility for people with disabilities, published and used in research."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "FTM, a manga translation tool",
+      "description": "Final degree project, approved with the top grade (10/10)",
+      "startDate": "2026-03",
+      "endDate": "2026-07",
+      "highlights": [
+        "Offline Python pipeline that detects speech balloons, extracts the Japanese text, translates it and edits the image.",
+        "Fine-tuned YOLOv8-seg for detection, MangaOCR for text extraction and a local LLM (Ollama/TranslateGemma) for translation.",
+        "78.6% of translations were rated good."
+      ],
+      "keywords": ["Detection", "OCR", "Translation", "Editing"]
+    }
+  ],
+  "skills": [
+    { "name": "Languages", "keywords": ["TypeScript", "JavaScript", "Node.js", "Python", "Go", "SQL", "R"] },
+    { "name": "Back end", "keywords": ["NestJS", "Express", "FastAPI", "Django", "TypeORM", "Sequelize", "REST", "Webhooks", "Bull/Redis"] },
+    { "name": "Front end and mobile", "keywords": ["Angular", "React", "React Native", "Expo"] },
+    { "name": "Data", "keywords": ["PostgreSQL", "SQL Server", "MySQL/MariaDB", "Redis", "Data modeling", "Query optimization"] },
+    { "name": "Integrations", "keywords": ["Protheus ERP", "TecnoSpeed", "DocuSign", "Pagarme", "WhatsApp (WAHA)"] },
+    { "name": "AI and geospatial", "keywords": ["Computer vision", "OCR", "Fine-tuning", "Local LLMs", "GDAL", "Sentinel"] },
+    { "name": "Infrastructure", "keywords": ["Docker", "CI/CD", "AWS", "Azure", "GCP", "Git"] }
+  ],
+  "education": [
+    { "institution": "IFRS", "studyType": "Technology degree", "area": "Systems Analysis and Development", "startDate": "2023", "endDate": "2026" },
+    { "institution": "IFRS", "studyType": "Technical diploma", "area": "Internet Computing", "startDate": "2018", "endDate": "2022" }
+  ],
+  "languages": [
+    { "language": "Portuguese", "fluency": "native" },
+    { "language": "English", "fluency": "advanced technical reading, intermediate conversation" }
+  ]
+}
