@@ -3,12 +3,25 @@
   "basics": {
     "name": "Bruno Nascimento",
     "label": "Desenvolvedor Full-Stack | Integrações e Soluções para Clientes",
+    "image": "foto.jpg",
     "email": "chipskein.dev@gmail.com",
     "summary": "Desenvolvedor full-stack com 5 anos de experiência adaptando e integrando software à operação de clientes do agronegócio, da indústria e da logística. Entrego de ponta a ponta: API, interface, integração com ERP e diagnóstico em produção. Já construí do zero o back-end de um produto que chegou à produção, liderei equipes de 3 a 5 pessoas e desenvolvi um projeto de IA aplicada com LLM local, OCR e visão computacional.",
-    "location": { "city": "Rio Grande", "region": "RS", "countryCode": "BR" },
+    "location": {
+      "city": "Rio Grande",
+      "region": "RS",
+      "countryCode": "BR"
+    },
     "profiles": [
-      { "network": "LinkedIn", "username": "brunoafdon", "url": "https://www.linkedin.com/in/brunoafdon" },
-      { "network": "GitHub", "username": "Chipskein", "url": "https://github.com/Chipskein" }
+      {
+        "network": "LinkedIn",
+        "username": "brunoafdon",
+        "url": "https://www.linkedin.com/in/brunoafdon"
+      },
+      {
+        "network": "GitHub",
+        "username": "Chipskein",
+        "url": "https://github.com/Chipskein"
+      }
     ]
   },
   "work": [
@@ -28,7 +41,8 @@
         "Desenvolvi telas, relatórios e formulários em Angular/TypeScript, como auditoria de uso por filial e saldos de estoque com exportação para Excel.",
         "Desenvolvi em Python/FastAPI o serviço de aferição de pivôs de irrigação que substituiu planilhas manuais.",
         "Acompanhei reuniões com clientes e implementei no produto os ajustes levantados."
-      ]
+      ],
+      "story": "Trabalho no ConnectERP, um sistema de gestão usado por empresas do agronegócio, da indústria e da logística. Cada cliente opera de um jeito, e eu adapto o sistema para se encaixar em cada um."
     },
     {
       "name": "Gestão Boa",
@@ -41,7 +55,8 @@
         "Desenvolvi em Go e PostgreSQL o back-end web e mobile de uma plataforma de gestão financeira para pequenos negócios (serviços, vendedores, comissões e caixa), do zero à produção.",
         "Implementei agendamento por WhatsApp (WAHA) e links públicos, ampliando os canais de reserva sem exigir um app dedicado.",
         "Publiquei os serviços com Docker em VPS e GCP, assumindo o ciclo completo do back-end."
-      ]
+      ],
+      "story": "Fiz do zero o back-end de uma plataforma que ajuda pequenos negócios, como salões e barbearias, a cuidar de serviços, comissões e caixa. Dá até para agendar pelo WhatsApp."
     },
     {
       "name": "SIAPESQ",
@@ -54,7 +69,8 @@
         "Liderei de 3 a 5 desenvolvedores em duas plataformas para os setores pesqueiro e ambiental, coordenando decisões técnicas e de arquitetura. Ambas foram entregues em produção.",
         "Desenvolvi o back-end do SIAPREPS (Python, Node.js e PostgreSQL), plataforma embarcada que gera mapas de calor de espécies e se integra ao GPS dos navios.",
         "Construí pipelines de CI/CD para baixar variáveis ambientais (Sentinel/GDAL) e gerar modelos de distribuição de espécies em R, com deploy em AWS e VPS."
-      ]
+      ],
+      "story": "Liderei uma equipe de 3 a 5 pessoas em duas plataformas para a pesca e o meio ambiente. Uma delas vai a bordo do navio e ajuda a decidir onde pescar."
     },
     {
       "name": "AIRed",
@@ -69,7 +85,8 @@
         "Construí o processamento de imagens de satélite (Sentinel, GDAL e Azure Functions) que automatizou relatórios de qualidade de pasto.",
         "Integrei pagamentos com o Pagarme: cobranças, planos recorrentes e webhooks.",
         "Escrevi testes automatizados e sustentei os serviços com Docker na Azure."
-      ]
+      ],
+      "story": "Cuidei do back-end de uma plataforma de gestão com cerca de 1.500 fazendas e fiz um app que continua funcionando no campo, mesmo sem sinal."
     },
     {
       "name": "IFRS",
@@ -79,7 +96,8 @@
       "endDate": "2022-03",
       "highlights": [
         "Desenvolvi o QLocal de ponta a ponta (Node.js, PostgreSQL, Redis e React Native), app de avaliação de locais com foco em acessibilidade para PcD, publicado e usado em pesquisa."
-      ]
+      ],
+      "story": "No estágio, fiz o QLocal, um app para avaliar se os lugares são acessíveis para pessoas com deficiência."
     }
   ],
   "projects": [
@@ -93,24 +111,133 @@
         "Ajuste fino do YOLOv8-seg para detecção, OCR com MangaOCR e tradução com LLM local (Ollama/TranslateGemma).",
         "78,6% das traduções foram avaliadas como boas."
       ],
-      "keywords": ["Detecção", "OCR", "Tradução", "Edição"]
+      "keywords": [
+        "Detecção",
+        "OCR",
+        "Tradução",
+        "Edição"
+      ],
+      "story": "No meu TCC, criei uma ferramenta que lê páginas de mangá em japonês, traduz o texto e o coloca de volta nos balões. Tudo roda no próprio computador, sem internet. O trabalho foi aprovado com nota 10."
     }
   ],
   "skills": [
-    { "name": "Linguagens", "keywords": ["TypeScript", "JavaScript", "Node.js", "Python", "Go", "SQL", "R"] },
-    { "name": "Back-end", "keywords": ["NestJS", "Express", "FastAPI", "Django", "TypeORM", "Sequelize", "REST", "Webhooks", "Bull/Redis"] },
-    { "name": "Front-end e mobile", "keywords": ["Angular", "React", "React Native", "Expo"] },
-    { "name": "Dados", "keywords": ["PostgreSQL", "SQL Server", "MySQL/MariaDB", "Redis", "Modelagem de dados", "Otimização de consultas"] },
-    { "name": "Integrações", "keywords": ["ERP Protheus", "TecnoSpeed", "DocuSign", "Pagarme", "WhatsApp (WAHA)"] },
-    { "name": "IA e geoespacial", "keywords": ["Visão computacional", "OCR", "Fine-tuning", "LLMs locais", "GDAL", "Sentinel"] },
-    { "name": "Infraestrutura", "keywords": ["Docker", "CI/CD", "AWS", "Azure", "GCP", "Git"] }
+    {
+      "name": "Linguagens",
+      "keywords": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "Go",
+        "SQL",
+        "R"
+      ]
+    },
+    {
+      "name": "Back-end",
+      "keywords": [
+        "NestJS",
+        "Express",
+        "FastAPI",
+        "Django",
+        "TypeORM",
+        "Sequelize",
+        "REST",
+        "Webhooks",
+        "Bull/Redis"
+      ]
+    },
+    {
+      "name": "Front-end e mobile",
+      "keywords": [
+        "Angular",
+        "React",
+        "React Native",
+        "Expo"
+      ]
+    },
+    {
+      "name": "Dados",
+      "keywords": [
+        "PostgreSQL",
+        "SQL Server",
+        "MySQL/MariaDB",
+        "Redis",
+        "Modelagem de dados",
+        "Otimização de consultas"
+      ]
+    },
+    {
+      "name": "Integrações",
+      "keywords": [
+        "ERP Protheus",
+        "TecnoSpeed",
+        "DocuSign",
+        "Pagarme",
+        "WhatsApp (WAHA)"
+      ]
+    },
+    {
+      "name": "IA e geoespacial",
+      "keywords": [
+        "Visão computacional",
+        "OCR",
+        "Fine-tuning",
+        "LLMs locais",
+        "GDAL",
+        "Sentinel"
+      ]
+    },
+    {
+      "name": "Infraestrutura",
+      "keywords": [
+        "Docker",
+        "CI/CD",
+        "AWS",
+        "Azure",
+        "GCP",
+        "Git"
+      ]
+    }
   ],
   "education": [
-    { "institution": "IFRS", "studyType": "Tecnólogo", "area": "Análise e Desenvolvimento de Sistemas", "startDate": "2023", "endDate": "2026" },
-    { "institution": "IFRS", "studyType": "Técnico", "area": "Informática para Internet", "startDate": "2018", "endDate": "2022" }
+    {
+      "institution": "IFRS",
+      "studyType": "Tecnólogo",
+      "area": "Análise e Desenvolvimento de Sistemas",
+      "startDate": "2023",
+      "endDate": "2026"
+    },
+    {
+      "institution": "IFRS",
+      "studyType": "Técnico",
+      "area": "Informática para Internet",
+      "startDate": "2018",
+      "endDate": "2022"
+    }
   ],
   "languages": [
-    { "language": "Português", "fluency": "nativo" },
-    { "language": "Inglês", "fluency": "leitura técnica avançada, conversação intermediária" }
-  ]
+    {
+      "language": "Português",
+      "fluency": "nativo"
+    },
+    {
+      "language": "Inglês",
+      "fluency": "leitura técnica avançada, conversação intermediária"
+    }
+  ],
+  "landing": {
+    "ola": "Oi, eu sou Bruno.",
+    "intro": [
+      "Sou de Rio Grande, no sul do Brasil, e desenvolvo software há 5 anos. Gosto de trabalhar perto do problema real: entender como a pessoa faz hoje e construir algo que funcione na rotina dela.",
+      "Já fiz sistemas para fazendas, navios de pesca, salões de beleza e indústrias. Trabalho do banco de dados à tela."
+    ],
+    "trabalhos": "Por onde passei",
+    "projeto": "Um projeto de que gosto",
+    "usa": "O que eu uso",
+    "estudo": "Estudos e idiomas",
+    "detalhes": "Ver detalhes",
+    "fim": "Vamos conversar?",
+    "fimTexto": "O jeito mais fácil de falar comigo é por e-mail."
+  }
 }

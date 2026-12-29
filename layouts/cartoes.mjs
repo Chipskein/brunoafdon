@@ -1,0 +1,10 @@
+// Cartões: fundo colorido suave, blocos arredondados e competências ao lado.
+import { partes, pagina } from './base.mjs';
+export default (cv, idioma, o) => { const p = partes(cv, idioma, o); return pagina(p, 'Plus+Jakarta+Sans:wght@400;500;600;700;800', `
+body{background:#e3edff;color:#25304a;font-family:"Plus Jakarta Sans",Arial,sans-serif;font-size:16px}
+.w{max-width:1200px;margin:auto;padding:clamp(16px,3vw,40px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:start}
+header,section{background:#fff;border-radius:24px;padding:clamp(22px,3vw,36px)}header{grid-column:1/-1;background:#2350d8;color:#fff;display:grid;grid-template-columns:1fr 1.2fr;gap:20px clamp(24px,5vw,64px);padding:clamp(28px,5vw,60px)}
+h1{font-size:clamp(34px,4.4vw,52px);font-weight:800;letter-spacing:-.03em}.cargo{font-size:20px;font-weight:600;margin-top:12px}.foco{color:#d5e0ff}.contato{gap:0 20px}.contato a{text-underline-offset:4px;font-weight:500}.acoes{gap:10px;margin-top:20px}.acoes a{padding:0 18px;border-radius:12px;background:#3f69e6;text-decoration:none;font-weight:600;font-size:15px}.acoes .pri{background:#ffd34d;color:#25304a}
+.col{display:grid;gap:20px}h2{font-size:24px;font-weight:800;color:#14204a}article{margin-top:24px}article+article{border-top:1px solid #dfe7f7;padding-top:24px}.data{color:#2350d8;font-weight:600;font-size:14.5px}h3{font-size:18px;font-weight:700;margin-top:4px;color:#14204a}h3 span{font-weight:500;color:#5a6785}h3 span::before{content:"· "}.sub{color:#5a6785;font-size:15px;margin-top:4px}ul{margin-top:12px}li{margin-bottom:7px}li::marker{color:#2350d8}
+.grupos{display:grid;gap:18px;margin-top:20px}h4{font-size:15px;font-weight:700;margin-bottom:8px}.tags{gap:7px}.tags span{background:#e9f0ff;border-radius:8px;padding:4px 10px;font-size:14px;font-weight:500}.idiomas{margin-top:24px;font-size:15px}
+@media(max-width:860px){.w,header{grid-template-columns:1fr}}`, `<div class="w"><header><div>${p.nome}</div><div>${p.resumo}${p.acoes}${p.contato}</div></header><div class="col">${p.exp}</div><div class="col">${p.skills}${p.proj}${p.edu}</div></div>`); };

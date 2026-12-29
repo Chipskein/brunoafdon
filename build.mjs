@@ -1,23 +1,26 @@
 // node build.mjs          -> landing + PDF + DOCX, em pt e en
 // node build.mjs --html   -> só a landing (rápido)
+// node build.mjs --landing=nome -> usa layouts/nome.mjs na landing (padrão: humano)
 // node build.mjs --layout=nome -> usa layouts/nome.mjs no PDF/DOCX (padrão: ats)
-import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, existsSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync, mkdtempSync, existsSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import landing from './layouts/landing.mjs';
 
 const raiz = import.meta.dirname, dist = join(raiz, 'docs');
 const args = process.argv.slice(2);
 const nomeLayout = args.find((a) => a.startsWith('--layout='))?.split('=')[1] ?? 'ats';
 const { default: impresso } = await import(`./layouts/${nomeLayout}.mjs`);
+const nomeLanding = args.find((a) => a.startsWith('--landing='))?.split('=')[1] ?? 'humano';
+const { default: landing } = await import(`./layouts/${nomeLanding}.mjs`);
 const chrome = process.env.CHROME ?? 'google-chrome-stable';
 const d = new Date(), hoje = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
 const arquivos = { pt: 'Bruno_Nascimento_Curriculo_PT', en: 'Bruno_Nascimento_Resume_EN' };
 
 mkdirSync(join(dist, 'en'), { recursive: true });
 writeFileSync(join(dist, '.nojekyll'), '');
+cpSync(join(raiz, 'assets'), dist, { recursive: true });
 const tmp = mkdtempSync(join(tmpdir(), 'cv-'));
 try {
   for (const [idioma, arquivo] of Object.entries(arquivos)) {
