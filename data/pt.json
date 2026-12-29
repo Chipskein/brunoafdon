@@ -44,7 +44,8 @@
       ],
       "story": "Trabalho no ConnectERP, um sistema de gestão usado por empresas do agronegócio, da indústria e da logística. Cada cliente opera de um jeito, e eu adapto o sistema para se encaixar em cada um.",
       "cena": "industria",
-      "lugar": "Indústria"
+      "lugar": "Indústria",
+      "logo": "oficina5.png"
     },
     {
       "name": "Gestão Boa",
@@ -60,7 +61,8 @@
       ],
       "story": "Fiz parte da equipe que criou do zero uma plataforma para pequenos negócios, como salões e barbearias, cuidarem de serviços, comissões e caixa. Comecei no back-end e, com o tempo, passei a cuidar da infraestrutura: servidores, deploy, backup e monitoramento.",
       "cena": "loja",
-      "lugar": "Loja"
+      "lugar": "Loja",
+      "logo": "gestaoboa.png"
     },
     {
       "name": "SIAPESQ",
@@ -78,7 +80,8 @@
       ],
       "story": "Fiz a API principal e o banco de dados, do zero, de um sistema que ajuda navios de pesca a decidir onde pescar. Mas passei a maior parte do tempo nas ferramentas internas, que buscavam dados ambientais em várias fontes e os preparavam para treinar modelos que estimam onde cada espécie ocorre. Também liderei uma equipe de 3 a 5 pessoas e ajudei a contratar e treinar quem chegava.",
       "cena": "navio",
-      "lugar": "Barco"
+      "lugar": "Barco",
+      "logo": "siapesq.png"
     },
     {
       "name": "AIRed",
@@ -96,7 +99,8 @@
       ],
       "story": "Cuidei do back-end de uma plataforma de gestão de fazendas e fiz um app que continua funcionando no campo, mesmo sem sinal.",
       "cena": "fazenda",
-      "lugar": "Fazenda"
+      "lugar": "Fazenda",
+      "logo": "aired.png"
     },
     {
       "name": "IFRS",
@@ -116,7 +120,8 @@
         }
       ],
       "cena": "escola",
-      "lugar": "Escola"
+      "lugar": "Escola",
+      "logo": "ifrs.png"
     }
   ],
   "skills": [

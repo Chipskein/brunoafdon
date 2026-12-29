@@ -44,7 +44,8 @@
       ],
       "story": "I work on ConnectERP, a management system used by agribusiness, manufacturing and logistics companies. Every customer operates differently, and I adapt the system to fit each one.",
       "cena": "industria",
-      "lugar": "Factory"
+      "lugar": "Factory",
+      "logo": "oficina5.png"
     },
     {
       "name": "Gestão Boa",
@@ -60,7 +61,8 @@
       ],
       "story": "I was part of the team that created, from scratch, a platform for small businesses such as salons and barbershops to manage services, commissions and cash. I started on the back end and over time moved to looking after the infrastructure: servers, deployments, backups and monitoring.",
       "cena": "loja",
-      "lugar": "Shop"
+      "lugar": "Shop",
+      "logo": "gestaoboa.png"
     },
     {
       "name": "SIAPESQ",
@@ -78,7 +80,8 @@
       ],
       "story": "I built the main API and the database, from scratch, for a system that helps fishing vessels decide where to fish. But I spent most of my time on the internal tools, which gathered environmental data from several sources and prepared it to train models that estimate where each species occurs. I also led a team of 3 to 5 people and helped hire and train newcomers.",
       "cena": "navio",
-      "lugar": "Boat"
+      "lugar": "Boat",
+      "logo": "siapesq.png"
     },
     {
       "name": "AIRed",
@@ -96,7 +99,8 @@
       ],
       "story": "I looked after the back end of a farm management platform and built an app that keeps working in the field, even without a signal.",
       "cena": "fazenda",
-      "lugar": "Farm"
+      "lugar": "Farm",
+      "logo": "aired.png"
     },
     {
       "name": "IFRS",
@@ -116,7 +120,8 @@
         }
       ],
       "cena": "escola",
-      "lugar": "School"
+      "lugar": "School",
+      "logo": "ifrs.png"
     }
   ],
   "skills": [
