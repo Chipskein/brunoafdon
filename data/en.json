@@ -110,6 +110,15 @@
   ],
   "skills": [
     {
+      "name": "Teamwork",
+      "keywords": [
+        "Technical leadership",
+        "Hiring and training developers",
+        "Task management",
+        "Turning customer feedback into improvements"
+      ]
+    },
+    {
       "name": "Languages",
       "keywords": [
         "TypeScript",
@@ -203,7 +212,7 @@
       "area": "Systems Analysis and Development",
       "startDate": "2023",
       "endDate": "2026",
-      "note": "Final project (graded 10/10): a manga translation tool using computer vision, OCR and a local LLM."
+      "note": "Final project: a manga translation tool using computer vision, OCR and a local LLM."
     },
     {
       "institution": "IFRS",
@@ -235,7 +244,42 @@
     "estudo": "Education and languages",
     "detalhes": "See details",
     "fim": "Shall we talk?",
-    "fimTexto": "The easiest way to reach me is by email."
+    "fimTexto": "The easiest way to reach me is by email.",
+    "comoTrabalho": {
+      "titulo": "How I work",
+      "itens": [
+        {
+          "titulo": "I listen before I build",
+          "texto": "I sit in on customer meetings and turn what they bring up into product improvements."
+        },
+        {
+          "titulo": "I help the team move",
+          "texto": "I have led a team, helped hire and trained newcomers. I also step in to help others get unblocked."
+        },
+        {
+          "titulo": "I learn what the job needs",
+          "texto": "I have worked on back end, interfaces, environmental data and infrastructure, in fields as different as fishing, farms and salons."
+        },
+        {
+          "titulo": "I go to the root cause",
+          "texto": "When a system kept crashing under too much data, I traced the problem to its source and fixed it."
+        }
+      ]
+    },
+    "tecnologias": [
+      {
+        "titulo": "Day to day",
+        "texto": "TypeScript, Node.js, Angular and PostgreSQL"
+      },
+      {
+        "titulo": "I also work with",
+        "texto": "Python, Go, React Native, Docker and GitHub Actions"
+      },
+      {
+        "titulo": "I have integrated",
+        "texto": "Protheus ERP, DocuSign, Pagarme and WhatsApp"
+      }
+    ]
   },
   "projetosOcultos": [
     {

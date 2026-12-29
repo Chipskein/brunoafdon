@@ -110,6 +110,15 @@
   ],
   "skills": [
     {
+      "name": "Trabalho em equipe",
+      "keywords": [
+        "Liderança técnica",
+        "Contratação e treinamento de devs",
+        "Gestão de tarefas",
+        "Retorno de clientes em melhorias"
+      ]
+    },
+    {
       "name": "Linguagens",
       "keywords": [
         "TypeScript",
@@ -203,7 +212,7 @@
       "area": "Análise e Desenvolvimento de Sistemas",
       "startDate": "2023",
       "endDate": "2026",
-      "note": "TCC com nota 10: ferramenta de tradução de mangás com visão computacional, OCR e LLM local."
+      "note": "TCC: ferramenta de tradução de mangás com visão computacional, OCR e LLM local."
     },
     {
       "institution": "IFRS",
@@ -235,7 +244,42 @@
     "estudo": "Estudos e idiomas",
     "detalhes": "Ver detalhes",
     "fim": "Vamos conversar?",
-    "fimTexto": "O jeito mais fácil de falar comigo é por e-mail."
+    "fimTexto": "O jeito mais fácil de falar comigo é por e-mail.",
+    "comoTrabalho": {
+      "titulo": "Como eu trabalho",
+      "itens": [
+        {
+          "titulo": "Escuto antes de construir",
+          "texto": "Acompanho reuniões com clientes e transformo o que eles trazem em ajustes no produto."
+        },
+        {
+          "titulo": "Ajudo o time a andar",
+          "texto": "Já liderei uma equipe, ajudei a contratar e treinei quem chegava. Também entro para destravar problemas dos outros."
+        },
+        {
+          "titulo": "Aprendo o que o trabalho pede",
+          "texto": "Já passei por back-end, telas, dados ambientais e infraestrutura, em áreas tão diferentes quanto pesca, fazendas e salões."
+        },
+        {
+          "titulo": "Vou até a causa",
+          "texto": "Quando um sistema caía por excesso de dados, fui atrás da origem do problema até resolver."
+        }
+      ]
+    },
+    "tecnologias": [
+      {
+        "titulo": "No dia a dia",
+        "texto": "TypeScript, Node.js, Angular e PostgreSQL"
+      },
+      {
+        "titulo": "Também trabalho com",
+        "texto": "Python, Go, React Native, Docker e GitHub Actions"
+      },
+      {
+        "titulo": "Já integrei",
+        "texto": "ERP Protheus, DocuSign, Pagarme e WhatsApp"
+      }
+    ]
   },
   "projetosOcultos": [
     {
