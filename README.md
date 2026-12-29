@@ -1,6 +1,6 @@
 # Currículo interativo em 3D
 
-Meu currículo em forma de ilha, com visual de PS1. Cada prédio é um lugar onde trabalhei: dá para fazer o passeio guiado ou dirigir um caminhãozinho até eles.
+Meu currículo em forma de ilha, com visual de PS1. Cada ponto da ilha é um lugar onde trabalhei, todos no Brasil: dá para fazer o passeio guiado ou dirigir um caminhãozinho até eles.
 
 ### [Visitar a ilha](https://chipskein.github.io/brunoafdon/3d/)
 
