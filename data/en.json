@@ -303,7 +303,11 @@
       "visitados": "places visited",
       "completo": "You have seen the whole island. Thanks for visiting!"
     },
-    "ver3d": "See it in 3D"
+    "ver3d": "See it in 3D",
+    "tema": {
+      "escuro": "Dark theme",
+      "claro": "Light theme"
+    }
   },
   "projetosOcultos": [
     {

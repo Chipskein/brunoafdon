@@ -303,7 +303,11 @@
       "visitados": "lugares visitados",
       "completo": "Você conheceu a ilha toda. Obrigado pela visita!"
     },
-    "ver3d": "Ver em 3D"
+    "ver3d": "Ver em 3D",
+    "tema": {
+      "escuro": "Tema escuro",
+      "claro": "Tema claro"
+    }
   },
   "projetosOcultos": [
     {
