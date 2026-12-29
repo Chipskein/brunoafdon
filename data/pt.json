@@ -97,9 +97,10 @@
       "startDate": "2021-06",
       "endDate": "2022-03",
       "highlights": [
-        "Desenvolvi em grupo o QLocal, app de avaliação de locais com foco em acessibilidade para PcD, atuando no back-end (Node.js, PostgreSQL e Redis) e no mobile (React Native). O app foi publicado e tem pedido de registro de programa de computador depositado no INPI."
+        "Desenvolvi em grupo o QLocal, app de avaliação de locais com foco em acessibilidade para PcD, atuando no back-end (Node.js, PostgreSQL e Redis) e no mobile (React Native). O app foi publicado.",
+        "Coautor do registro do QLocal como programa de computador no INPI (BR512022003521-9, 2022)."
       ],
-      "story": "Em um projeto de extensão, ajudei a criar o QLocal, um app para avaliar se os lugares são acessíveis para pessoas com deficiência. O app foi publicado e tem pedido de registro no INPI.",
+      "story": "Em um projeto de extensão, ajudei a criar o QLocal, um app para avaliar se os lugares são acessíveis para pessoas com deficiência. O app foi publicado e tem registro no INPI, do qual sou um dos autores.",
       "links": [
         {
           "label": "Ver o registro do QLocal",

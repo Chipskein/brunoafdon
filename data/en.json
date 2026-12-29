@@ -97,9 +97,10 @@
       "startDate": "2021-06",
       "endDate": "2022-03",
       "highlights": [
-        "Worked in a group to build QLocal, an app for rating places on accessibility for people with disabilities, contributing to the back end (Node.js, PostgreSQL and Redis) and mobile app (React Native). The app was published and has a software registration filed with INPI, Brazil’s intellectual property office."
+        "Worked in a group to build QLocal, an app for rating places on accessibility for people with disabilities, contributing to the back end (Node.js, PostgreSQL and Redis) and mobile app (React Native). The app was published.",
+        "Co-author of QLocal’s software registration with INPI, Brazil’s intellectual property office (BR512022003521-9, 2022)."
       ],
-      "story": "In a university outreach project, I helped create QLocal, an app for rating how accessible places are for people with disabilities. The app was published and has a software registration filed with INPI, Brazil’s intellectual property office.",
+      "story": "In a university outreach project, I helped create QLocal, an app for rating how accessible places are for people with disabilities. The app was published and is registered with INPI, Brazil’s intellectual property office, with me as one of the authors.",
       "links": [
         {
           "label": "See the QLocal registration (in Portuguese)",
