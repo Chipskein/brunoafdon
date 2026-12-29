@@ -19,9 +19,9 @@ summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;fo
 details ul{font-size:16.5px}li{margin-bottom:7px}li::marker{color:#e0a800}
 .usa p{margin-top:12px}.fim{background:#fff3cf;border-radius:20px;padding:clamp(24px,5vw,40px)}.fim .contato{margin-top:10px}`,
   `<div class="w"><header>${b.image ? `<img class="foto" src="${idioma === 'pt' ? '' : '../'}${esc(b.image)}" width="168" height="168" alt="${esc(b.name)}">` : ''}<h1><span>${esc(l.ola)}</span></h1>${l.intro.map((x) => `<p class="intro">${esc(x)}</p>`).join('')}${p.contato}${p.acoes.replace('class="pri" ', '')}</header>
-<section><h2>${esc(l.trabalhos)}</h2>${cv.work.map((w) => `<article><h3>${esc(w.name)}</h3><p class="sub">${esc(w.position)}, ${periodo(w, idioma)}</p><p>${esc(w.story)}</p>${mais(w.highlights)}</article>`).join('')}</section>
-<section><h2>${esc(l.projeto)}</h2>${cv.projects.map((x) => `<article><h3>${esc(x.name)}</h3><p>${esc(x.story)}</p>${mais(x.highlights)}</article>`).join('')}</section>
+<section><h2>${esc(l.trabalhos)}</h2>${cv.work.map((w) => `<article><h3>${esc(w.name)}</h3><p class="sub">${esc(w.position)}, ${periodo(w, idioma)}</p><p>${esc(w.story)}</p>${(w.links ?? []).map((k) => `<p class="leve"><a href="${esc(k.url)}">${esc(k.label)}</a></p>`).join('')}${mais(w.highlights)}</article>`).join('')}</section>
+${cv.projects.length ? `<section><h2>${esc(l.projeto)}</h2>${cv.projects.map((x) => `<article><h3>${esc(x.name)}</h3><p>${esc(x.story)}</p>${mais(x.highlights)}</article>`).join('')}</section>` : ''}
 <section class="usa"><h2>${esc(l.usa)}</h2>${cv.skills.map((s) => `<p><b>${esc(s.name)}:</b> ${esc(s.keywords.join(', '))}</p>`).join('')}</section>
-<section class="usa"><h2>${esc(l.estudo)}</h2>${cv.education.map((e) => `<p><b>${esc(e.area)}</b><br>${esc(e.studyType)}, ${esc(e.institution)}, ${esc(e.startDate)} – ${esc(e.endDate)}</p>`).join('')}${cv.languages.map((x) => `<p><b>${esc(x.language)}:</b> ${esc(x.fluency)}</p>`).join('')}</section>
+<section class="usa"><h2>${esc(l.estudo)}</h2>${cv.education.map((e) => `<p><b>${esc(e.area)}</b><br>${esc(e.studyType)}, ${esc(e.institution)}, ${esc(e.startDate)} – ${esc(e.endDate)}${e.note ? `<br>${esc(e.note)}` : ''}</p>`).join('')}${cv.languages.map((x) => `<p><b>${esc(x.language)}:</b> ${esc(x.fluency)}</p>`).join('')}</section>
 <section class="fim"><h2>${esc(l.fim)}</h2><p>${esc(l.fimTexto)}</p>${p.contato}</section></div>`);
 };

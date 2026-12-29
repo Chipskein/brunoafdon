@@ -53,9 +53,9 @@ footer{background:var(--red);color:#fff}footer h2{font-size:clamp(28px,4vw,52px)
 <section class="band quadro"><h2>${t.linha}</h2><div class="anos"><b></b><div>${anos.map((a) => `<span>${a}</span>`).join('')}</div></div><div>${barras}</div></section>
 <main class="band">
 <section class="sec"><h2>${t.exp}</h2><div>${cv.work.map((w) => `<article id="${esc(ancora(w.name))}"><h3>${esc(w.name)}</h3><p class="papel">${esc(w.position)}</p><p>${esc([periodo(w, idioma), w.location].join(', '))}</p>${w.description ? `<p>${esc(w.description)}</p>` : ''}${lista(w.highlights)}</article>`).join('')}</div></section>
-<section class="sec"><h2>${t.proj}</h2><div>${cv.projects.map((p) => `<article><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>${p.keywords ? `<div class="etapas">${p.keywords.map((k) => `<span>${esc(k)}</span>`).join('')}</div>` : ''}${lista(p.highlights)}</article>`).join('')}</div></section>
+${cv.projects.length ? `<section class="sec"><h2>${t.proj}</h2><div>${cv.projects.map((p) => `<article><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>${p.keywords ? `<div class="etapas">${p.keywords.map((k) => `<span>${esc(k)}</span>`).join('')}</div>` : ''}${lista(p.highlights)}</article>`).join('')}</div></section>` : ''}
 <section class="sec"><h2>${t.skills}</h2><dl>${cv.skills.map((s) => `<dt>${esc(s.name)}</dt><dd>${esc(s.keywords.join(', '))}</dd>`).join('')}</dl></section>
-<section class="sec"><h2>${t.edu}</h2><dl>${cv.education.map((e) => `<dt>${esc(e.startDate)} – ${esc(e.endDate)}</dt><dd>${esc(e.studyType)}, ${esc(e.area)}, ${esc(e.institution)}</dd>`).join('')}${cv.languages.map((l) => `<dt>${esc(l.language)}</dt><dd>${esc(l.fluency)}</dd>`).join('')}</dl></section>
+<section class="sec"><h2>${t.edu}</h2><dl>${cv.education.map((e) => `<dt>${esc(e.startDate)} – ${esc(e.endDate)}</dt><dd>${esc(e.studyType)}, ${esc(e.area)}, ${esc(e.institution)}${e.note ? `<br>${esc(e.note)}` : ''}</dd>`).join('')}${cv.languages.map((l) => `<dt>${esc(l.language)}</dt><dd>${esc(l.fluency)}</dd>`).join('')}</dl></section>
 </main>
 <footer class="band"><h2>${t.contato}</h2><p><a href="mailto:${esc(b.email)}">${esc(b.email)}</a>${b.profiles.map((p) => `<a href="${esc(p.url)}">${esc(p.network)}</a>`).join('')}</p></footer>
 </body></html>`;

@@ -5,7 +5,7 @@
     "label": "Full-Stack Developer | Integrations and Customer Solutions",
     "image": "foto.jpg",
     "email": "chipskein.dev@gmail.com",
-    "summary": "Full-stack developer with 5 years of experience adapting and integrating software into customers' operations in agribusiness, manufacturing and logistics. I deliver end to end: API, interface, ERP integration and production troubleshooting. I built the back end of a product from scratch through to production, led teams of 3 to 5 people, and developed an applied AI project with a local LLM, OCR and computer vision.",
+    "summary": "Full-stack developer with 5 years of experience adapting and integrating software into customers' operations in agribusiness, manufacturing and logistics. I deliver end to end: API, interface, ERP integration and production troubleshooting. I helped take a product from scratch to production, working on back end and DevOps, and led a team of 3 to 5 people, taking part in hiring and training.",
     "location": {
       "city": "Rio Grande",
       "region": "RS",
@@ -46,17 +46,17 @@
     },
     {
       "name": "Gestão Boa",
-      "position": "Back-end Developer",
+      "position": "Back-end Developer and DevOps",
       "location": "Rio Grande, Brazil",
       "startDate": "2023-12",
       "endDate": "2025-12",
       "description": "Consulting, alongside main role",
       "highlights": [
-        "Built the web and mobile back end of a financial management platform for small businesses in Go and PostgreSQL (services, sellers, commissions and cash control), from scratch to production.",
+        "Built, as part of a team, the web and mobile back end of a financial management platform for small businesses in Go and PostgreSQL (services, sellers, commissions and cash control), from scratch to production.",
         "Implemented booking through WhatsApp (WAHA) and public links, adding channels without requiring a dedicated app.",
-        "Deployed the services with Docker on VPS and GCP, owning the full back-end cycle."
+        "In a second phase, worked mainly as sysadmin/DevOps: VPS and GCP servers with Docker and Nginx, deployments with GitHub Actions, domains and SSL with Cloudflare, monitoring with Uptime Kuma and Netdata, backups and database, with occasional work on new features."
       ],
-      "story": "I built, from scratch, the back end of a platform that helps small businesses such as salons and barbershops manage services, commissions and cash. Customers can even book through WhatsApp."
+      "story": "I was part of the team that created, from scratch, a platform for small businesses such as salons and barbershops to manage services, commissions and cash. I started on the back end and over time moved to looking after the infrastructure: servers, deployments, backups and monitoring."
     },
     {
       "name": "SIAPESQ",
@@ -66,11 +66,13 @@
       "endDate": "2025-09",
       "description": "Consulting, alongside main role",
       "highlights": [
-        "Led 3 to 5 developers on two platforms for the fishing and environmental sectors, coordinating technical and architectural decisions. Both were delivered to production.",
-        "Built the back end of SIAPREPS (Python, Node.js and PostgreSQL), an onboard platform that generates species heatmaps and integrates with vessel GPS.",
-        "Built CI/CD pipelines to download environmental variables (Sentinel/GDAL) and generate species distribution models in R, deployed to AWS and VPS."
+        "Worked mainly on internal data tooling: collecting open environmental data (Copernicus/Sentinel, NOAA and other sources), processing maps with GDAL to extract variables, and preparing them to train species distribution models (SDM, in R).",
+        "Built the main API of SIAPREPS (Python and Node.js) and designed its PostgreSQL database from scratch, with occasional work on the interface. The onboard platform generates species heatmaps and integrates with vessel GPS.",
+        "Automated data collection and model generation with CI/CD pipelines, deployed to AWS and VPS.",
+        "Led 3 to 5 developers on two platforms for the fishing and environmental sectors, coordinating technical decisions, supporting task management and helping the team get unblocked.",
+        "Took part in hiring and training new developers."
       ],
-      "story": "I led a team of 3 to 5 people on two platforms for fishing and the environment. One of them goes on board the vessel and helps decide where to fish."
+      "story": "I built the main API and the database, from scratch, for a system that helps fishing vessels decide where to fish. But I spent most of my time on the internal tools, which gathered environmental data from several sources and prepared it to train models that estimate where each species occurs. I also led a team of 3 to 5 people and helped hire and train newcomers."
     },
     {
       "name": "AIRed",
@@ -80,44 +82,30 @@
       "endDate": "2025-01",
       "description": "ManejoRemoto, a farm management platform",
       "highlights": [
-        "Owned the Python, Node.js and MariaDB back end of a platform serving about 1,500 farms in production.",
+        "Owned the Python, Node.js and MariaDB back end of a farm management platform in production.",
         "Built a sync service in Go and an offline-first React Native/Expo app for field use without coverage.",
         "Built satellite image processing (Sentinel, GDAL and Azure Functions) that automated pasture quality reports.",
         "Integrated Pagarme payments: charges, recurring plans and webhooks.",
         "Wrote automated tests and maintained the services with Docker on Azure."
       ],
-      "story": "I looked after the back end of a management platform with about 1,500 farms and built an app that keeps working in the field, even without a signal."
+      "story": "I looked after the back end of a farm management platform and built an app that keeps working in the field, even without a signal."
     },
     {
       "name": "IFRS",
-      "position": "Full-Stack Developer (internship)",
+      "position": "Full-Stack Developer (university outreach project)",
       "location": "Rio Grande, Brazil",
       "startDate": "2021-06",
       "endDate": "2022-03",
       "highlights": [
-        "Built QLocal end to end (Node.js, PostgreSQL, Redis and React Native), an app for rating places on accessibility for people with disabilities, published and used in research."
+        "Worked in a group to build QLocal, an app for rating places on accessibility for people with disabilities, contributing to the back end (Node.js, PostgreSQL and Redis) and mobile app (React Native). The app was published and has a software registration filed with INPI, Brazil’s intellectual property office."
       ],
-      "story": "During my internship I built QLocal, an app for rating how accessible places are for people with disabilities."
-    }
-  ],
-  "projects": [
-    {
-      "name": "FTM, a manga translation tool",
-      "description": "Final degree project, approved with the top grade (10/10)",
-      "startDate": "2026-03",
-      "endDate": "2026-07",
-      "highlights": [
-        "Offline Python pipeline that detects speech balloons, extracts the Japanese text, translates it and edits the image.",
-        "Fine-tuned YOLOv8-seg for detection, MangaOCR for text extraction and a local LLM (Ollama/TranslateGemma) for translation.",
-        "78.6% of translations were rated good."
-      ],
-      "keywords": [
-        "Detection",
-        "OCR",
-        "Translation",
-        "Editing"
-      ],
-      "story": "For my final degree project I built a tool that reads manga pages in Japanese, translates the text and puts it back in the speech balloons. It all runs on your own computer, offline. It was approved with the top grade."
+      "story": "In a university outreach project, I helped create QLocal, an app for rating how accessible places are for people with disabilities. The app was published and has a software registration filed with INPI, Brazil’s intellectual property office.",
+      "links": [
+        {
+          "label": "See the QLocal registration (in Portuguese)",
+          "url": "https://redeintegra.mec.gov.br/t/IFRS-qlocal---aplicativo-para-avaliacao-de-acessibilidade-espacial"
+        }
+      ]
     }
   ],
   "skills": [
@@ -180,19 +168,27 @@
     {
       "name": "AI and geospatial",
       "keywords": [
+        "Data pipelines",
         "Computer vision",
         "OCR",
         "Fine-tuning",
         "Local LLMs",
         "GDAL",
-        "Sentinel"
+        "Copernicus/Sentinel",
+        "NOAA"
       ]
     },
     {
       "name": "Infrastructure",
       "keywords": [
+        "Linux",
         "Docker",
+        "Nginx",
+        "GitHub Actions",
         "CI/CD",
+        "Cloudflare",
+        "Uptime Kuma",
+        "Netdata",
         "AWS",
         "Azure",
         "GCP",
@@ -206,7 +202,8 @@
       "studyType": "Technology degree",
       "area": "Systems Analysis and Development",
       "startDate": "2023",
-      "endDate": "2026"
+      "endDate": "2026",
+      "note": "Final project (graded 10/10): a manga translation tool using computer vision, OCR and a local LLM."
     },
     {
       "institution": "IFRS",
@@ -239,5 +236,26 @@
     "detalhes": "See details",
     "fim": "Shall we talk?",
     "fimTexto": "The easiest way to reach me is by email."
-  }
+  },
+  "projetosOcultos": [
+    {
+      "name": "FTM, a manga translation tool",
+      "description": "Final degree project, approved with the top grade (10/10)",
+      "startDate": "2026-03",
+      "endDate": "2026-07",
+      "highlights": [
+        "Offline Python pipeline that detects speech balloons, extracts the Japanese text, translates it and edits the image.",
+        "Fine-tuned YOLOv8-seg for detection, MangaOCR for text extraction and a local LLM (Ollama/TranslateGemma) for translation.",
+        "78.6% of translations were rated good."
+      ],
+      "keywords": [
+        "Detection",
+        "OCR",
+        "Translation",
+        "Editing"
+      ],
+      "story": "For my final degree project I built a tool that reads manga pages in Japanese, translates the text and puts it back in the speech balloons. It all runs on your own computer, offline. It was approved with the top grade."
+    }
+  ],
+  "projects": []
 }

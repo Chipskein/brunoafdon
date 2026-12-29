@@ -17,9 +17,9 @@ ul{margin:2pt 0 0;padding-left:13pt}li{margin:0 0 1.5pt;break-inside:avoid}a{col
 <p>${esc(b.location.city)}, ${esc(b.location.region)} | <a href="mailto:${esc(b.email)}">${esc(b.email)}</a> | ${b.profiles.map((p) => `<a href="${esc(p.url)}">${esc(p.url.replace(/^https:\/\/(www\.)?/, ''))}</a>`).join(' | ')}</p>
 <h2>${t.resumo}</h2><p>${esc(b.summary)}</p>
 <h2>${t.exp}</h2>${cv.work.map((w) => item(`${w.position}, ${w.name}`, w, [w.location, w.description]) + lista(w.highlights)).join('')}
-<h2>${t.proj}</h2>${cv.projects.map((p) => item(p.name, p, [p.description]) + lista(p.highlights)).join('')}
+${cv.projects.length ? `<h2>${t.proj}</h2>${cv.projects.map((p) => item(p.name, p, [p.description]) + lista(p.highlights)).join('')}` : ''}
 <h2>${t.skills}</h2>${cv.skills.map((s) => `<p><b>${esc(s.name)}:</b> ${esc(s.keywords.join(', '))}</p>`).join('')}
-<h2>${t.edu}</h2>${cv.education.map((e) => `<p><b>${esc(e.studyType)}, ${esc(e.area)}</b>, ${esc(e.institution)}, ${esc(e.startDate)} – ${esc(e.endDate)}</p>`).join('')}
+<h2>${t.edu}</h2>${cv.education.map((e) => `<p><b>${esc(e.studyType)}, ${esc(e.area)}</b>, ${esc(e.institution)}, ${esc(e.startDate)} – ${esc(e.endDate)}${e.note ? `<br>${esc(e.note)}` : ''}</p>`).join('')}
 <h2>${t.lang}</h2><p>${cv.languages.map((l) => `${esc(l.language)}: ${esc(l.fluency)}`).join(' | ')}</p>
 </body></html>`;
 }
