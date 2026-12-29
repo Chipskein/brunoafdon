@@ -304,9 +304,10 @@
       "dica": "Arraste para girar. Clique em um lugar para visitar.",
       "comecar": "Começar o passeio",
       "dirigir": "Dirigir o caminhão",
-      "dicaDirigir": "Use as setas ou WASD, ou segure o dedo/mouse para onde quer ir. Chegue perto de um lugar para conhecer.",
+      "dicaDirigir": "Use as setas ou WASD, ou segure o dedo/mouse para onde quer ir. Chegue perto de um lugar para conhecer. Espaço dá um backflip.",
       "visitados": "lugares visitados",
-      "completo": "Você conheceu a ilha toda. Obrigado pela visita!"
+      "completo": "Você conheceu a ilha toda. Obrigado pela visita!",
+      "flip": "Backflip!"
     },
     "ver3d": "Ver em 3D",
     "tema": {

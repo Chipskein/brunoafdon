@@ -304,9 +304,10 @@
       "dica": "Drag to rotate. Click a place to visit it.",
       "comecar": "Start the tour",
       "dirigir": "Drive the truck",
-      "dicaDirigir": "Use the arrow keys or WASD, or press and hold where you want to go. Get close to a place to learn about it.",
+      "dicaDirigir": "Use the arrow keys or WASD, or press and hold where you want to go. Get close to a place to learn about it. Space does a backflip.",
       "visitados": "places visited",
-      "completo": "You have seen the whole island. Thanks for visiting!"
+      "completo": "You have seen the whole island. Thanks for visiting!",
+      "flip": "Backflip!"
     },
     "ver3d": "See it in 3D",
     "tema": {
