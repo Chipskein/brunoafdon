@@ -42,7 +42,9 @@
         "Built a Python/FastAPI service for assessing irrigation pivots, replacing manual spreadsheets.",
         "Sat in on customer meetings and implemented the requested adjustments in the product."
       ],
-      "story": "I work on ConnectERP, a management system used by agribusiness, manufacturing and logistics companies. Every customer operates differently, and I adapt the system to fit each one."
+      "story": "I work on ConnectERP, a management system used by agribusiness, manufacturing and logistics companies. Every customer operates differently, and I adapt the system to fit each one.",
+      "cena": "industria",
+      "lugar": "Factory"
     },
     {
       "name": "Gestão Boa",
@@ -56,7 +58,9 @@
         "Implemented booking through WhatsApp (WAHA) and public links, adding channels without requiring a dedicated app.",
         "In a second phase, worked mainly as sysadmin/DevOps: VPS and GCP servers with Docker and Nginx, deployments with GitHub Actions, domains and SSL with Cloudflare, monitoring with Uptime Kuma and Netdata, backups and database, with occasional work on new features."
       ],
-      "story": "I was part of the team that created, from scratch, a platform for small businesses such as salons and barbershops to manage services, commissions and cash. I started on the back end and over time moved to looking after the infrastructure: servers, deployments, backups and monitoring."
+      "story": "I was part of the team that created, from scratch, a platform for small businesses such as salons and barbershops to manage services, commissions and cash. I started on the back end and over time moved to looking after the infrastructure: servers, deployments, backups and monitoring.",
+      "cena": "loja",
+      "lugar": "Shop"
     },
     {
       "name": "SIAPESQ",
@@ -72,7 +76,9 @@
         "Led 3 to 5 developers on two platforms for the fishing and environmental sectors, coordinating technical decisions, supporting task management and helping the team get unblocked.",
         "Took part in hiring and training new developers."
       ],
-      "story": "I built the main API and the database, from scratch, for a system that helps fishing vessels decide where to fish. But I spent most of my time on the internal tools, which gathered environmental data from several sources and prepared it to train models that estimate where each species occurs. I also led a team of 3 to 5 people and helped hire and train newcomers."
+      "story": "I built the main API and the database, from scratch, for a system that helps fishing vessels decide where to fish. But I spent most of my time on the internal tools, which gathered environmental data from several sources and prepared it to train models that estimate where each species occurs. I also led a team of 3 to 5 people and helped hire and train newcomers.",
+      "cena": "navio",
+      "lugar": "Boat"
     },
     {
       "name": "AIRed",
@@ -88,7 +94,9 @@
         "Integrated Pagarme payments: charges, recurring plans and webhooks.",
         "Wrote automated tests and maintained the services with Docker on Azure."
       ],
-      "story": "I looked after the back end of a farm management platform and built an app that keeps working in the field, even without a signal."
+      "story": "I looked after the back end of a farm management platform and built an app that keeps working in the field, even without a signal.",
+      "cena": "fazenda",
+      "lugar": "Farm"
     },
     {
       "name": "IFRS",
@@ -106,7 +114,9 @@
           "label": "See the QLocal registration (in Portuguese)",
           "url": "https://redeintegra.mec.gov.br/t/IFRS-qlocal---aplicativo-para-avaliacao-de-acessibilidade-espacial"
         }
-      ]
+      ],
+      "cena": "escola",
+      "lugar": "School"
     }
   ],
   "skills": [
@@ -280,7 +290,20 @@
         "titulo": "I have integrated",
         "texto": "Protheus ERP, DocuSign, Pagarme and WhatsApp"
       }
-    ]
+    ],
+    "ilha": {
+      "inicio": "Start",
+      "anterior": "Previous",
+      "proximo": "Next",
+      "simples": "See the simple version",
+      "dica": "Drag to rotate. Click a place to visit it.",
+      "comecar": "Start the tour",
+      "dirigir": "Drive the truck",
+      "dicaDirigir": "Use the arrow keys or WASD, or press and hold where you want to go. Get close to a place to learn about it.",
+      "visitados": "places visited",
+      "completo": "You have seen the whole island. Thanks for visiting!"
+    },
+    "ver3d": "See it in 3D"
   },
   "projetosOcultos": [
     {

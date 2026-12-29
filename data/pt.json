@@ -42,7 +42,9 @@
         "Desenvolvi em Python/FastAPI o serviço de aferição de pivôs de irrigação que substituiu planilhas manuais.",
         "Acompanhei reuniões com clientes e implementei no produto os ajustes levantados."
       ],
-      "story": "Trabalho no ConnectERP, um sistema de gestão usado por empresas do agronegócio, da indústria e da logística. Cada cliente opera de um jeito, e eu adapto o sistema para se encaixar em cada um."
+      "story": "Trabalho no ConnectERP, um sistema de gestão usado por empresas do agronegócio, da indústria e da logística. Cada cliente opera de um jeito, e eu adapto o sistema para se encaixar em cada um.",
+      "cena": "industria",
+      "lugar": "Indústria"
     },
     {
       "name": "Gestão Boa",
@@ -56,7 +58,9 @@
         "Implementei agendamento por WhatsApp (WAHA) e links públicos, ampliando os canais de reserva sem exigir um app dedicado.",
         "Em uma segunda fase, atuei principalmente como sysadmin/DevOps: servidores em VPS e GCP com Docker e Nginx, deploy com GitHub Actions, domínios e SSL com Cloudflare, monitoramento com Uptime Kuma e Netdata, backup e banco de dados, com participação pontual em novas funcionalidades."
       ],
-      "story": "Fiz parte da equipe que criou do zero uma plataforma para pequenos negócios, como salões e barbearias, cuidarem de serviços, comissões e caixa. Comecei no back-end e, com o tempo, passei a cuidar da infraestrutura: servidores, deploy, backup e monitoramento."
+      "story": "Fiz parte da equipe que criou do zero uma plataforma para pequenos negócios, como salões e barbearias, cuidarem de serviços, comissões e caixa. Comecei no back-end e, com o tempo, passei a cuidar da infraestrutura: servidores, deploy, backup e monitoramento.",
+      "cena": "loja",
+      "lugar": "Loja"
     },
     {
       "name": "SIAPESQ",
@@ -72,7 +76,9 @@
         "Liderei de 3 a 5 desenvolvedores em duas plataformas para os setores pesqueiro e ambiental, coordenando decisões técnicas, apoiando a gestão de tarefas e ajudando a destravar problemas do time.",
         "Participei da contratação e do treinamento de novos desenvolvedores."
       ],
-      "story": "Fiz a API principal e o banco de dados, do zero, de um sistema que ajuda navios de pesca a decidir onde pescar. Mas passei a maior parte do tempo nas ferramentas internas, que buscavam dados ambientais em várias fontes e os preparavam para treinar modelos que estimam onde cada espécie ocorre. Também liderei uma equipe de 3 a 5 pessoas e ajudei a contratar e treinar quem chegava."
+      "story": "Fiz a API principal e o banco de dados, do zero, de um sistema que ajuda navios de pesca a decidir onde pescar. Mas passei a maior parte do tempo nas ferramentas internas, que buscavam dados ambientais em várias fontes e os preparavam para treinar modelos que estimam onde cada espécie ocorre. Também liderei uma equipe de 3 a 5 pessoas e ajudei a contratar e treinar quem chegava.",
+      "cena": "navio",
+      "lugar": "Barco"
     },
     {
       "name": "AIRed",
@@ -88,7 +94,9 @@
         "Integrei pagamentos com o Pagarme: cobranças, planos recorrentes e webhooks.",
         "Escrevi testes automatizados e sustentei os serviços com Docker na Azure."
       ],
-      "story": "Cuidei do back-end de uma plataforma de gestão de fazendas e fiz um app que continua funcionando no campo, mesmo sem sinal."
+      "story": "Cuidei do back-end de uma plataforma de gestão de fazendas e fiz um app que continua funcionando no campo, mesmo sem sinal.",
+      "cena": "fazenda",
+      "lugar": "Fazenda"
     },
     {
       "name": "IFRS",
@@ -106,7 +114,9 @@
           "label": "Ver o registro do QLocal",
           "url": "https://redeintegra.mec.gov.br/t/IFRS-qlocal---aplicativo-para-avaliacao-de-acessibilidade-espacial"
         }
-      ]
+      ],
+      "cena": "escola",
+      "lugar": "Escola"
     }
   ],
   "skills": [
@@ -280,7 +290,20 @@
         "titulo": "Já integrei",
         "texto": "ERP Protheus, DocuSign, Pagarme e WhatsApp"
       }
-    ]
+    ],
+    "ilha": {
+      "inicio": "Início",
+      "anterior": "Anterior",
+      "proximo": "Próximo",
+      "simples": "Ver versão simples",
+      "dica": "Arraste para girar. Clique em um lugar para visitar.",
+      "comecar": "Começar o passeio",
+      "dirigir": "Dirigir o caminhão",
+      "dicaDirigir": "Use as setas ou WASD, ou segure o dedo/mouse para onde quer ir. Chegue perto de um lugar para conhecer.",
+      "visitados": "lugares visitados",
+      "completo": "Você conheceu a ilha toda. Obrigado pela visita!"
+    },
+    "ver3d": "Ver em 3D"
   },
   "projetosOcultos": [
     {

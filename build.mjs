@@ -14,6 +14,7 @@ const nomeLayout = args.find((a) => a.startsWith('--layout='))?.split('=')[1] ??
 const { default: impresso } = await import(`./layouts/${nomeLayout}.mjs`);
 const nomeLanding = args.find((a) => a.startsWith('--landing='))?.split('=')[1] ?? 'humano';
 const { default: landing } = await import(`./layouts/${nomeLanding}.mjs`);
+const { default: ilha3d } = await import('./layouts/ilha3d.mjs');
 const chrome = process.env.CHROME ?? 'google-chrome-stable';
 const d = new Date(), hoje = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
 const arquivos = { pt: 'Bruno_Nascimento_Curriculo_PT', en: 'Bruno_Nascimento_Resume_EN' };
@@ -26,6 +27,9 @@ try {
   for (const [idioma, arquivo] of Object.entries(arquivos)) {
     const cv = JSON.parse(readFileSync(join(raiz, 'data', `${idioma}.json`), 'utf8'));
     writeFileSync(join(dist, idioma === 'pt' ? '' : idioma, 'index.html'), landing(cv, idioma, { arquivo, hoje }));
+    const pasta3d = join(dist, idioma === 'pt' ? '' : idioma, '3d');
+    mkdirSync(pasta3d, { recursive: true });
+    writeFileSync(join(pasta3d, 'index.html'), ilha3d(cv, idioma, { arquivo, simples: '../index.html' }));
     if (args.includes('--html')) continue;
     const html = join(tmp, `${arquivo}.html`);
     writeFileSync(html, impresso(cv, idioma));
