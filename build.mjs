@@ -19,6 +19,9 @@ const chrome = process.env.CHROME ?? 'google-chrome-stable';
 const d = new Date(), hoje = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
 const arquivos = { pt: 'Bruno_Nascimento_Curriculo_PT', en: 'Bruno_Nascimento_Resume_EN' };
 
+// ícone da aba: caminho relativo até docs/
+const comIcone = (html, ate) => html.replace('<title>', `<link rel="icon" href="${ate}favicon.svg" type="image/svg+xml"><link rel="icon" href="${ate}icone.png" sizes="192x192"><link rel="apple-touch-icon" href="${ate}icone.png"><title>`);
+
 mkdirSync(join(dist, 'en'), { recursive: true });
 writeFileSync(join(dist, '.nojekyll'), '');
 cpSync(join(raiz, 'assets'), dist, { recursive: true });
@@ -26,10 +29,10 @@ const tmp = mkdtempSync(join(tmpdir(), 'cv-'));
 try {
   for (const [idioma, arquivo] of Object.entries(arquivos)) {
     const cv = JSON.parse(readFileSync(join(raiz, 'data', `${idioma}.json`), 'utf8'));
-    writeFileSync(join(dist, idioma === 'pt' ? '' : idioma, 'index.html'), landing(cv, idioma, { arquivo, hoje }));
+    writeFileSync(join(dist, idioma === 'pt' ? '' : idioma, 'index.html'), comIcone(landing(cv, idioma, { arquivo, hoje }), idioma === 'pt' ? '' : '../'));
     const pasta3d = join(dist, idioma === 'pt' ? '' : idioma, '3d');
     mkdirSync(pasta3d, { recursive: true });
-    writeFileSync(join(pasta3d, 'index.html'), ilha3d(cv, idioma, { arquivo, simples: '../index.html' }));
+    writeFileSync(join(pasta3d, 'index.html'), comIcone(ilha3d(cv, idioma, { arquivo, simples: '../index.html' }), idioma === 'pt' ? '../' : '../../'));
     if (args.includes('--html')) continue;
     const html = join(tmp, `${arquivo}.html`);
     writeFileSync(html, impresso(cv, idioma));
