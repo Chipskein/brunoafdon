@@ -57,7 +57,7 @@ ${cv.projects.length ? `<section class="sec"><h2>${t.proj}</h2><div>${cv.project
 <section class="sec"><h2>${t.skills}</h2><dl>${cv.skills.map((s) => `<dt>${esc(s.name)}</dt><dd>${esc(s.keywords.join(', '))}</dd>`).join('')}</dl></section>
 <section class="sec"><h2>${t.edu}</h2><dl>${cv.education.map((e) => `<dt>${esc(e.startDate)} – ${esc(e.endDate)}</dt><dd>${esc(e.studyType)}, ${esc(e.area)}, ${esc(e.institution)}${e.note ? `<br>${esc(e.note)}` : ''}</dd>`).join('')}${cv.languages.map((l) => `<dt>${esc(l.language)}</dt><dd>${esc(l.fluency)}</dd>`).join('')}</dl></section>
 </main>
-<footer class="band"><h2>${t.contato}</h2><p><a href="mailto:${esc(b.email)}">${esc(b.email)}</a>${b.profiles.map((p) => `<a href="${esc(p.url)}">${esc(p.network)}</a>`).join('')}</p></footer>
+<footer class="band"><h2>${t.contato}</h2><p>${b.profiles.map((p) => `<a href="${esc(p.url)}">${esc(p.network)}</a>`).join('')}<a href="mailto:${esc(b.email)}">${esc(b.email)}</a></p></footer>
 </body></html>`;
 }
 const ancora = (s) => s.normalize('NFD').replace(/[^\w]+/g, '-').toLowerCase();

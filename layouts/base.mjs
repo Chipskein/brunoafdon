@@ -8,7 +8,7 @@ export function partes(cv, idioma, { arquivo }) {
     t, b,
     nome: `<h1>${esc(b.name)}</h1><p class="cargo">${esc(cargo)}</p><p class="foco">${esc(foco ?? '')}</p>`,
     resumo: `<p class="resumo">${esc(b.summary)}</p>`,
-    contato: `<p class="contato"><a href="mailto:${esc(b.email)}">${esc(b.email)}</a>${b.profiles.map((p) => `<a href="${esc(p.url)}">${esc(p.network)}</a>`).join('')}</p>`,
+    contato: `<p class="contato">${b.profiles.map((p) => `<a href="${esc(p.url)}">${esc(p.network)}</a>`).join('')}<a href="mailto:${esc(b.email)}">${esc(b.email)}</a></p>`,
     acoes: `<p class="acoes"><a class="pri" href="${base}${arquivo}.pdf" download>${t.pdf}</a><a href="${base}${arquivo}.docx" download>${t.docx}</a><a href="${idioma === 'pt' ? 'en/index.html' : '../index.html'}">${t.outro}</a></p>`,
     menu: `<nav><a href="#exp">${t.exp}</a>${cv.projects.length ? `<a href="#proj">${t.proj}</a>` : ''}<a href="#skills">${t.skills}</a><a href="#edu">${t.edu}</a></nav>`,
     exp: `<section id="exp"><h2>${t.exp}</h2>${cv.work.map((w) => `<article><p class="data">${periodo(w, idioma)}</p><div><h3>${esc(w.position)} <span>${esc(w.name)}</span></h3><p class="sub">${esc([w.location, w.description].filter(Boolean).join(' · '))}</p>${lista(w.highlights)}</div></article>`).join('')}</section>`,
